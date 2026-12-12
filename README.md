@@ -111,6 +111,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [claude-session-tint](./plugins/claude-session-tint)
 
 ### AI & Speech
+- [raphael-core](https://github.com/bhurn02/raphael-core) - Tensura fan mod for the Claude desktop app: an animated voice core that speaks a one-line report of each reply, voiced locally by Kokoro, with English subtitles. MIT.
 - [speech-ai](https://github.com/fasuizu-br/speech-ai-examples) - Speech AI plugin with pronunciation assessment, text-to-speech, and speech-to-text. 8 MCP tools for language learning, accessibility, and voice applications.
 
 ### Automation DevOps
